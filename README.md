@@ -8,6 +8,9 @@ These themes restyle the Firefox window itself (hiding toolbars, changing chrome
 
 ![WMP10 Theme](Screenshots/wmp10.png)
 
+
+![WMP9 Theme](Screenshots/wmp9.png)
+
 ## ⚠️ Important: Use a Dedicated Profile
 
 **Do not install these themes in your main Firefox profile.**
