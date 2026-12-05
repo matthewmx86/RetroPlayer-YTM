@@ -232,6 +232,9 @@
             #6382c4 8px, 
             #708dc9 9px) !important;
         height: 20px !important;
+        width: 98% !important;
+        padding-left: 1% !important;
+        padding-right: 1% !important;
     }
         
     .slider-knob-inner {
@@ -262,11 +265,17 @@
     
     #progressContainer {
         background: linear-gradient(to bottom, #26318c, #516aad 30%, #8ebadc) !important;
+                box-shadow: 1px 0  #2f7c92 inset, -1px 0 #5e55d0 inset !important;
+    }
+    
+    #progress-bar .bar-container {
+        width: 98% !important;
+        margin-left: 1% !important;
     }
     
     #progress-bar #progressContainer {
         margin-top: -8px !important;
-        height: 6px !important;
+        height: 8px !important;
     }
     
     #volume-slider #progressContainer {
@@ -287,7 +296,8 @@
 
     #progress-bar #primaryProgress {
         margin-top: 1px !important;
-        height: 4px !important;
+        height: 6px !important;
+        margin-left: 1px !important;
     }
     
     #progress-bar #secondaryProgress {
