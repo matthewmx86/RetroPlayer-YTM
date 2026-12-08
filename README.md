@@ -72,8 +72,12 @@ You can also pin the window or set it to start maximized for a more app-like fee
 ## Themes
 
 - **WMP10** – Inspired by Windows Media Player 10
+- **WMP9** – Inspired by Windows Media Player 9
 
 More themes coming.
+
+## Known Issues
+Mini player and fullscreen modes are not currently supported and are visually broken when using these themes. Work in progress...
 
 ## License
 
